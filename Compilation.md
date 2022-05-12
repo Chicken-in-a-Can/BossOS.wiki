@@ -11,3 +11,8 @@ To Compile:
 `sudo mkarchiso -w bosswork -o ~/ -v BossOS/OS`  
 
 This will compile BossOS and place the ISO into your home directory. This ISO may be less stable than any official release. Some features may be unfinished.
+
+## Important:
+If at any point the compilation fails **DO NOT** just delete the files, this can cause damage to your system. First you must run   
+`findmnt` and find if the folder is mounted, if it is, unmount it and then you can delete the files.
+More information can be found on the [arch linux wiki](https://wiki.archlinux.org/title/Archiso#Removal_of_work_directory)  
